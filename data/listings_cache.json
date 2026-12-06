@@ -1,48 +1,34 @@
 {
   "version": 1,
   "source_site": "eauctionsindia",
-  "updated_at": "2026-12-06T07:01:25.043647+00:00",
+  "updated_at": "2026-12-06T20:17:39.877579+00:00",
   "listings": {
     "ei_913874": {
       "stable_id": "ei_913874",
-      "url": "https://www.eauctionsindia.com/properties/913874",
+      "url": "https://www.eauctionsindia.com/properties/913875",
       "title": "Auction 913874",
-      "price_display": "₹1,00,000.00",
-      "price_inr": 100000.0,
+      "price_display": "₹1,80,000.00",
+      "price_inr": 180000.0,
       "state": "Gujarat",
       "city": null,
       "district": null,
       "property_type": null,
       "bank": null,
-      "content_hash": "sha256:27e64d678d7eab3ef659eecd6690d6675572151397e69267bb5467891f779025",
+      "content_hash": "sha256:b093c294e2717219c75b749f9ed7dc881da66895de5f53c6ed6cf6c6a9854403",
       "stream_label": "Vehicles · Gujarat"
     },
     "ei_913875": {
       "stable_id": "ei_913875",
-      "url": "https://www.eauctionsindia.com/properties/930472",
+      "url": "https://www.eauctionsindia.com/properties/913875",
       "title": "Auction 913875",
-      "price_display": "₹11,00,000.00",
-      "price_inr": 1100000.0,
+      "price_display": "₹1,80,000.00",
+      "price_inr": 180000.0,
       "state": "Gujarat",
       "city": null,
       "district": null,
       "property_type": null,
       "bank": null,
-      "content_hash": "sha256:5e6c2244a67abffe7fb81bce231d722c505fc778859f1ad7fd28b1be93e46f3a",
-      "stream_label": "Vehicles · Gujarat"
-    },
-    "ei_923323": {
-      "stable_id": "ei_923323",
-      "url": "https://www.eauctionsindia.com/properties/925315",
-      "title": "Auction 923323",
-      "price_display": "₹3,50,000.00",
-      "price_inr": 350000.0,
-      "state": "Gujarat",
-      "city": null,
-      "district": null,
-      "property_type": null,
-      "bank": null,
-      "content_hash": "sha256:c4c0c7a00726e2ed56c548e57fc1cf9c8f4e7a30a7d81abca5b22dee69330791",
+      "content_hash": "sha256:04bd672a86a479c27485ec7c868855c0dc6196b12e74c93fcb07efbf14dc1dc1",
       "stream_label": "Vehicles · Gujarat"
     },
     "ei_924973": {
@@ -117,30 +103,30 @@
     },
     "ei_930476": {
       "stable_id": "ei_930476",
-      "url": "https://www.eauctionsindia.com/properties/930476",
+      "url": "https://www.eauctionsindia.com/properties/933445",
       "title": "Auction 930476",
-      "price_display": "₹3,25,000.00",
-      "price_inr": 325000.0,
+      "price_display": "₹5,00,000.00",
+      "price_inr": 500000.0,
       "state": "Gujarat",
       "city": null,
       "district": null,
       "property_type": null,
       "bank": null,
-      "content_hash": "sha256:9e1ee6c7102958d603605ca746ce309160a70677280926caea1a9ff5fbe7a20b",
+      "content_hash": "sha256:73bd6f57533e95051f1240b805fa7b007d3ad73968073d82bc749dd37110d498",
       "stream_label": "Vehicles · Gujarat"
     },
     "ei_933445": {
       "stable_id": "ei_933445",
-      "url": "https://www.eauctionsindia.com/properties/938823",
+      "url": "https://www.eauctionsindia.com/properties/933445",
       "title": "Auction 933445",
-      "price_display": "₹11,00,000.00",
-      "price_inr": 1100000.0,
+      "price_display": "₹5,00,000.00",
+      "price_inr": 500000.0,
       "state": "Gujarat",
       "city": null,
       "district": null,
       "property_type": null,
       "bank": null,
-      "content_hash": "sha256:d491d8b2a5f34db68eb5016982a907e133fa85eaacfec32a7321970685e4175a",
+      "content_hash": "sha256:405727bf044db15fd9eede095d7d43b63de77875f99cbeeb6ea9dd980fb59795",
       "stream_label": "Vehicles · Gujarat"
     },
     "ei_936080": {
@@ -215,16 +201,16 @@
     },
     "ei_938823": {
       "stable_id": "ei_938823",
-      "url": "https://www.eauctionsindia.com/properties/936080",
+      "url": "https://www.eauctionsindia.com/properties/940868",
       "title": "Auction 938823",
-      "price_display": "₹2,10,000.00",
-      "price_inr": 210000.0,
+      "price_display": "₹2,88,000.00",
+      "price_inr": 288000.0,
       "state": "Gujarat",
       "city": null,
       "district": null,
       "property_type": null,
       "bank": null,
-      "content_hash": "sha256:a11ede86f68b97b1fb221d0bd8b6b0474f77f04d578aeb905a34937cc61e2e92",
+      "content_hash": "sha256:3e6e66e8130d173a12948a39b220f8f996b99ccca05fbfdfc1e0eb3dbbf28b13",
       "stream_label": "Vehicles · Gujarat"
     },
     "ei_939416": {
@@ -338,6 +324,20 @@
       "bank": null,
       "content_hash": "sha256:5f150ea1db698d20e6da5ba25d82511ae027f9c661d198fe35c7e25321ece961",
       "stream_label": "Residential · Ahmedabad · Gujarat"
+    },
+    "ei_940868": {
+      "stable_id": "ei_940868",
+      "url": "https://www.eauctionsindia.com/properties/936080",
+      "title": "Auction 940868",
+      "price_display": "₹2,10,000.00",
+      "price_inr": 210000.0,
+      "state": "Gujarat",
+      "city": null,
+      "district": null,
+      "property_type": null,
+      "bank": null,
+      "content_hash": "sha256:470f6b3bd04a359553877eeb9d12cc1c5abf21e208e11bb397e21d6af538c8e4",
+      "stream_label": "Vehicles · Gujarat"
     }
   }
 }
