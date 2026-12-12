@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source_site": "eauctionsindia",
-  "updated_at": "2026-12-12T05:42:45.770711+00:00",
+  "updated_at": "2026-12-12T21:56:46.266398+00:00",
   "listings": {
     "ei_930475": {
       "stable_id": "ei_930475",
@@ -59,20 +59,6 @@
       "content_hash": "sha256:fa697c49d5963b8d123bf422b39fe6921d59796b4eae4a3748620ef47a8b3943",
       "stream_label": "Vehicles · Gujarat"
     },
-    "ei_936752": {
-      "stable_id": "ei_936752",
-      "url": "https://www.eauctionsindia.com/properties/944767",
-      "title": "Auction 936752",
-      "price_display": "₹3,10,64,000.00",
-      "price_inr": 31064000.0,
-      "state": "Gujarat",
-      "city": "Ahmedabad",
-      "district": null,
-      "property_type": null,
-      "bank": null,
-      "content_hash": "sha256:e336af2389dc1c9c5093b5eb5eba7a361e9b5896b89d6ef171242d7998e2c535",
-      "stream_label": "Residential · Ahmedabad · Gujarat"
-    },
     "ei_938823": {
       "stable_id": "ei_938823",
       "url": "https://www.eauctionsindia.com/properties/938823",
@@ -86,20 +72,6 @@
       "bank": null,
       "content_hash": "sha256:127b2fff4a44c11755dac0f0ea741f033f4acb2d5f81519b082a01e2ade7788c",
       "stream_label": "Vehicles · Gujarat"
-    },
-    "ei_939442": {
-      "stable_id": "ei_939442",
-      "url": "https://www.eauctionsindia.com/properties/939442",
-      "title": "Auction 939442",
-      "price_display": "₹18,90,000.00",
-      "price_inr": 1890000.0,
-      "state": "Gujarat",
-      "city": "Ahmedabad",
-      "district": null,
-      "property_type": null,
-      "bank": null,
-      "content_hash": "sha256:3a3aa10e3c740274acf728e419c34624696e802ae7b75b91944f8ed806183ef2",
-      "stream_label": "Residential · Ahmedabad · Gujarat"
     },
     "ei_940868": {
       "stable_id": "ei_940868",
@@ -173,30 +145,16 @@
     },
     "ei_943927": {
       "stable_id": "ei_943927",
-      "url": "https://www.eauctionsindia.com/properties/944789",
+      "url": "https://www.eauctionsindia.com/properties/943927",
       "title": "Auction 943927",
-      "price_display": "₹15,20,000.00",
-      "price_inr": 1520000.0,
+      "price_display": "₹8,25,000.00",
+      "price_inr": 825000.0,
       "state": "Gujarat",
       "city": "Ahmedabad",
       "district": null,
       "property_type": null,
       "bank": null,
-      "content_hash": "sha256:be50587a88d784564c189f16c9c3cd1c41d7a7f2ca55c178521396e066f81ec8",
-      "stream_label": "Residential · Ahmedabad · Gujarat"
-    },
-    "ei_944767": {
-      "stable_id": "ei_944767",
-      "url": "https://www.eauctionsindia.com/properties/944795",
-      "title": "Auction 944767",
-      "price_display": "₹3,10,64,000.00",
-      "price_inr": 31064000.0,
-      "state": "Gujarat",
-      "city": "Ahmedabad",
-      "district": null,
-      "property_type": null,
-      "bank": null,
-      "content_hash": "sha256:03225c051b762a245bf8478c41f38594b09ff7a67935eeee98056571a839a31a",
+      "content_hash": "sha256:346c940d390cac046fa6d934cd932a515cb0682ef8c08d9e56d6a963b0b91c04",
       "stream_label": "Residential · Ahmedabad · Gujarat"
     },
     "ei_944789": {
@@ -211,20 +169,6 @@
       "property_type": null,
       "bank": null,
       "content_hash": "sha256:9b0612b1093126851ebef85074955e8e0b2da9506b7c68eb546e6104545f4590",
-      "stream_label": "Residential · Ahmedabad · Gujarat"
-    },
-    "ei_944795": {
-      "stable_id": "ei_944795",
-      "url": "https://www.eauctionsindia.com/properties/939442",
-      "title": "Auction 944795",
-      "price_display": "₹18,90,000.00",
-      "price_inr": 1890000.0,
-      "state": "Gujarat",
-      "city": "Ahmedabad",
-      "district": null,
-      "property_type": null,
-      "bank": null,
-      "content_hash": "sha256:8e7802fa686e4834b271880787d81510747ef866f8d02369708a6a8e084609a6",
       "stream_label": "Residential · Ahmedabad · Gujarat"
     },
     "ei_945482": {
@@ -338,6 +282,62 @@
       "bank": null,
       "content_hash": "sha256:64e6bdde6c175731e6a1e7d784d4296d72237859751bb847342683751a379c9d",
       "stream_label": "Vehicles · Gujarat"
+    },
+    "ei_946566": {
+      "stable_id": "ei_946566",
+      "url": "https://www.eauctionsindia.com/properties/946567",
+      "title": "Auction 946566",
+      "price_display": "₹97,15,000.00",
+      "price_inr": 9715000.0,
+      "state": "Gujarat",
+      "city": "Ahmedabad",
+      "district": null,
+      "property_type": null,
+      "bank": null,
+      "content_hash": "sha256:f079cff0f84bfe02821e629419c7e9d04e1d4d02ba66d3878e65774b8afb424b",
+      "stream_label": "Residential · Ahmedabad · Gujarat"
+    },
+    "ei_946567": {
+      "stable_id": "ei_946567",
+      "url": "https://www.eauctionsindia.com/properties/943926",
+      "title": "Auction 946567",
+      "price_display": "₹45,00,000.00",
+      "price_inr": 4500000.0,
+      "state": "Gujarat",
+      "city": "Ahmedabad",
+      "district": null,
+      "property_type": null,
+      "bank": null,
+      "content_hash": "sha256:a4cb6870a2feddf0a5d0b1c1c461fce83b9425bacb3bf42d0931a120b8ebea8e",
+      "stream_label": "Residential · Ahmedabad · Gujarat"
+    },
+    "ei_947259": {
+      "stable_id": "ei_947259",
+      "url": "https://www.eauctionsindia.com/properties/947262",
+      "title": "Auction 947259",
+      "price_display": "₹13,73,000.00",
+      "price_inr": 1373000.0,
+      "state": "Gujarat",
+      "city": "Ahmedabad",
+      "district": null,
+      "property_type": null,
+      "bank": null,
+      "content_hash": "sha256:53114fb929529749eef87936cdc1e52b2646c7d683b5af93221200bcc3dee6e3",
+      "stream_label": "Residential · Ahmedabad · Gujarat"
+    },
+    "ei_947262": {
+      "stable_id": "ei_947262",
+      "url": "https://www.eauctionsindia.com/properties/944789",
+      "title": "Auction 947262",
+      "price_display": "₹15,20,000.00",
+      "price_inr": 1520000.0,
+      "state": "Gujarat",
+      "city": "Ahmedabad",
+      "district": null,
+      "property_type": null,
+      "bank": null,
+      "content_hash": "sha256:c819729029d2e0c96efe5199cfd689eadd5d5f8b81af9c264aa91b57eea7d512",
+      "stream_label": "Residential · Ahmedabad · Gujarat"
     }
   }
 }
